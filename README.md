@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Atul Chandra Nath
 
-I’m a passionate Automotive Software Engineering student with a strong interest in Computer Vision, Embedded Systems, and the use of Artificial Intelligence (AI) to solve real-world mobility challenges. My projects focus on areas like autonomous driving, intelligent license plate recognition, and UAV-based precision landing systems.
+I’m a passionate Web Engineering student with a strong interest in Computer Vision, Embedded Systems, and the use of Artificial Intelligence (AI) to solve real-world mobility challenges. My projects focus on areas like autonomous driving, intelligent license plate recognition, and UAV-based precision landing systems.
 
 I enjoy working at the intersection of hardware and software—where deep learning meets real-time systems. From developing OCR pipelines for multilingual license plates to building UAV navigation systems using RTK-GPS and MAVLink, I strive to apply cutting-edge technologies to impactful problems.
 
