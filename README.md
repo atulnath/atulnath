@@ -61,19 +61,23 @@ I build AI-driven perception systems for the transportation sector.
 
 ### 🔍 [German License Plate Recognition System](https://github.com/atulnath/german-license-plate-recognition)  
 A real-time detection and recognition pipeline built with **YOLOv8** and **EasyOCR**, trained and tested on real-world data.  
-📌 **Published at:** *2024 IEEE CPMT Symposium Japan*  
+📌 **Published at:** *2024 IEEE CPMT Symposium Japan (ICSJ)*  
 📖 **DOI:** [10.1109/ICSJ62869.2024.10804754](https://doi.org/10.1109/ICSJ62869.2024.10804754)
-
-### 📜 Bengali License Plate Recognition Using Contour + CNN (IEEE 2017)  
-📌 *Published at:* IEEE Region 10 Humanitarian Technology Conference  
-📍 Dhaka, Bangladesh  
-📖 **DOI:** [10.1109/R10-HTC.2017.8289029](https://doi.org/10.1109/R10-HTC.2017.8289029)  
-This project used **contour properties** and a basic **convolutional neural network** to recognize Bengali license plates—a foundational approach that led to deeper work in OCR and CV.
 
 ---
 
-### 🛰️ GPS UAV-Based Precision Landing (Master’s Thesis)  
-In-progress project using **RTK-GPS**, **Pixhawk**, and **MAVLink** for high-precision autonomous drone landing.
+### 🛰️ Real-Time Kinematic Based UAV Precision Landing *(Master’s Thesis)*  
+A high-precision autonomous drone landing system integrating **RTK-GPS**, **Pixhawk**, and **MAVLink**.  
+📌 **Published at:** *2026 International Symposium on Computer Science and Educational Technology (ISCSET)* — Lauta/Laubusch, Germany  
+📖 **DOI:** [10.1109/ISCSET70652.2026.11722612](https://doi.org)
+
+---
+
+### 📜 Bengali License Plate Recognition Using Contour + CNN  
+A foundational computer vision and OCR pipeline utilizing **contour properties** and a **convolutional neural network (CNN)** to recognize Bengali license plates.  
+📌 **Published at:** *2017 IEEE Region 10 Humanitarian Technology Conference (R10-HTC)* — Dhaka, Bangladesh  
+📖 **DOI:** [10.1109/R10-HTC.2017.8289029](https://doi.org/10.1109/R10-HTC.2017.8289029)
+
 
 ---
 
