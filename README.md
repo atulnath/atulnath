@@ -66,7 +66,7 @@ A real-time detection and recognition pipeline built with **YOLOv8** and **EasyO
 
 ---
 
-### 🛰️ Real-Time Kinematic Based UAV Precision Landing *(Master’s Thesis)*  
+### 🛰️ Real-Time Kinematic Based UAV Precision Landing 
 A high-precision autonomous drone landing system integrating **RTK-GPS**, **Pixhawk**, and **MAVLink**.  
 📌 **Published at:** *2026 International Symposium on Computer Science and Educational Technology (ISCSET)* — Lauta/Laubusch, Germany  
 📖 **DOI:** [10.1109/ISCSET70652.2026.11722612](https://doi.org)
